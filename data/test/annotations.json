@@ -1,0 +1,27 @@
+[
+    {
+        "decision_id": "sample_001",
+        "is_social_media_case": true,
+        "expected_post_count": 2,
+        "platforms": [
+            "Facebook"
+        ],
+        "notes": "Two distinct Facebook posts with hate speech against refugees"
+    },
+    {
+        "decision_id": "sample_002",
+        "is_social_media_case": true,
+        "expected_post_count": 1,
+        "platforms": [
+            "Telegram"
+        ],
+        "notes": "Single Telegram message with § 130 violation"
+    },
+    {
+        "decision_id": "sample_003",
+        "is_social_media_case": false,
+        "expected_post_count": 0,
+        "platforms": [],
+        "notes": "Verbal insult at public gathering, not social media"
+    }
+]

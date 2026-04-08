@@ -1,0 +1,89 @@
+# Baden-Württemberg Jurisdiction Configuration
+# Germany - DE-BW
+
+country: DE
+region: BW
+language: de
+
+# Criminal law norms related to hate speech, insults, and other online offenses
+relevant_norms:
+  # Offizialdelikte (state prosecutes automatically)
+  - "§ 86 StGB"    # Propaganda
+  - "§ 86a StGB"   # Symbols of unconstitutional organizations
+  - "§ 111 StGB"   # Public incitement to crimes
+  - "§ 129 StGB"   # Forming criminal organizations
+  - "§ 129a StGB"  # Terrorist organizations
+  - "§ 129b StGB"  # Organizations abroad
+  - "§ 130 StGB"   # Incitement of the people (Volksverhetzung)
+  - "§ 131 StGB"   # Depictions of cruel violence
+  - "§ 140 StGB"   # Endorsing or rewarding crimes
+  - "§ 166 StGB"   # Insulting religions/worldviews
+  - "§ 188 StGB"   # Defamation of persons in political life
+  - "§ 241 StGB"   # Threats
+  
+  # Antragsdelikte (require victim’s complaint)
+  - "§ 185 StGB"   # Insult
+  - "§ 186 StGB"   # Defamation
+  - "§ 187 StGB"   # Slander
+  - "§ 184 StGB"   # Pornography
+  - "§ 184i StGB"  # Sexual harassment
+  - "§ 201a StGB"  # Privacy violations (images)
+  - "§ 238 StGB"   # Stalking
+  - "§ 240 StGB"   # Coercion
+
+# Data source priority (fallback order)
+trusted_sources:
+  - openlegaldata    # Primary: OpenLegalData API/HuggingFace
+  - commoncrawl      # Fallback: Common Crawl archives
+  - manual           # Last resort: Manual corpus
+
+# Known social media platforms for detection
+known_platforms:
+  - Facebook
+  - Twitter
+  - X
+  - Instagram
+  - Telegram
+  - WhatsApp
+  - YouTube
+  - TikTok
+  - Reddit
+  - LinkedIn
+  - Xing
+  - Mastodon
+  - Threads
+  - VKontakte
+  - Pinterest
+
+# German court type prefixes
+court_prefixes:
+  - AG    # Amtsgericht
+  - LG    # Landgericht
+  - OLG   # Oberlandesgericht
+  - BGH   # Bundesgerichtshof
+  - VG    # Verwaltungsgericht
+  - VGH   # Verwaltungsgerichtshof
+
+# Cities with courts in Baden-Württemberg
+region_courts:
+  - Stuttgart
+  - Karlsruhe
+  - Mannheim
+  - Freiburg
+  - Heidelberg
+  - Ulm
+  - Heilbronn
+  - Pforzheim
+  - Reutlingen
+  - Tübingen
+  - Konstanz
+  - Offenburg
+  - Baden-Baden
+  - Ravensburg
+  - Rottweil
+  - Waldshut-Tiengen
+  - Mosbach
+  - Ellwangen
+  - Lörrach
+  - Villingen-Schwenningen
+  - Hechingen

@@ -1,0 +1,64 @@
+# National Germany Configuration (All Federal States)
+country: DE
+region: ALL
+language: de
+
+# Criminal law norms (Full expanded list)
+relevant_norms:
+  # Offizialdelikte
+  - "§ 86 StGB"
+  - "§ 86a StGB"
+  - "§ 111 StGB"
+  - "§ 129 StGB"
+  - "§ 129a StGB"
+  - "§ 129b StGB"
+  - "§ 130 StGB"
+  - "§ 131 StGB"
+  - "§ 140 StGB"
+  - "§ 166 StGB"
+  - "§ 188 StGB"
+  - "§ 241 StGB"
+  
+  # Antragsdelikte
+  - "§ 185 StGB"
+  - "§ 186 StGB"
+  - "§ 187 StGB"
+  - "§ 184 StGB"
+  - "§ 184i StGB"
+  - "§ 201a StGB"
+  - "§ 238 StGB"
+  - "§ 240 StGB"
+
+trusted_sources:
+  - openlegaldata
+  - manual
+
+known_platforms:
+  - Facebook
+  - Twitter
+  - X
+  - Instagram
+  - Telegram
+  - WhatsApp
+  - YouTube
+  - TikTok
+  - Reddit
+  - LinkedIn
+  - Xing
+  - Mastodon
+  - Threads
+
+court_prefixes:
+  - AG
+  - LG
+  - OLG
+  - BGH
+  - VG
+  - VGH
+  - BVerfG
+  - BSG
+  - BFH
+  - BAG
+
+# Empty list means "Match all courts" in this implementation
+region_courts: []
